@@ -125,8 +125,8 @@ importers:
         specifier: 0.15.0
         version: 0.15.0
       groq:
-        specifier: 6.0.0
-        version: 6.0.0
+        specifier: 7.0.0
+        version: 7.0.0
       nano-staged:
         specifier: 1.0.2
         version: 1.0.2
@@ -1318,9 +1318,9 @@ packages:
   graphemer@1.4.0:
     resolution: {integrity: sha512-EtKwoO6kxCL9WO5xipiHTZlSzBm7WLT627TqC/uVRd0HKmq8NXyebnNYxDoBi7wt8eTWrUrKXCOVaFq9x1kgag==}
 
-  groq@6.0.0:
-    resolution: {integrity: sha512-NPvl5mh4Y05WF80dEi8WPObeSxXjV3l2/SbfI7LPkoHH5tOdXnfHPpcsD60p/lIBioU/cn+ZkxwrAIyTVgqiew==}
-    engines: {node: '>=22.12'}
+  groq@7.0.0:
+    resolution: {integrity: sha512-xqYVaQTR9CpJUyI6Pt+cXC8D7Rck8Prxhm31bw74xreYtH0qV+FUKQuoJU6cRJ9anZ8qM807xk/kkNorCLf8ig==}
+    engines: {node: '>=22.21'}
 
   has-flag@4.0.0:
     resolution: {integrity: sha512-EykJT/Q1KjTWctppgIAgfSO0tKVuZUjhgMr17kqTumMl6Afv3EISleU7qZUzoXDFTAHTDC4NOoG/ZxU3EvlMPQ==}
@@ -3538,7 +3538,7 @@ snapshots:
 
   graphemer@1.4.0: {}
 
-  groq@6.0.0: {}
+  groq@7.0.0: {}
 
   has-flag@4.0.0: {}
 
